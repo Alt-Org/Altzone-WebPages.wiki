@@ -9,6 +9,7 @@ Feature-Sliced Design promotes the division of a system into layers and segments
 
 * **App**: The core layer of the application, containing global settings, providers, configurations, and entry points. In our setup, the App also serves as the host for the prepared pages, ensuring seamless integration with Next.js routing and rendering.
 * **PreparedPages**: Due to our use of Next.js, what would traditionally be the Pages layer in Feature-Sliced Design is referred to as PreparedPages. This layer contains the pre-configured pages that are ready to be rendered, encapsulating specific logic and UI for distinct user screens.
+* **Widgets**: Components that combine several features or entities to create reusable UI blocks. These are more complex than simple UI elements and are used to build significant portions of the user interface.
 * **Features**: reused implementations of entire product features, i.e. actions that bring business value to the user.
 * **Entities**: This layer handles domain-specific entities, such as user models, product data, etc.
 * **Shared**: Contains shared resources, utilities, and components that can be reused across different features and layers.
