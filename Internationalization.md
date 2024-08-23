@@ -16,7 +16,7 @@ Our pages support multiple languages, allowing users to interact with the interf
 
 ## Localization Files
 
-All localization files are stored in the `shared/i18n/locales` directory. These files contain the translation strings for each supported language. The structure of this directory typically includes subfolders for each language (e.g., `en`, `es`, `fr`), with JSON files inside representing various namespaces or sections of the application.
+All localization files are stored in the `shared/i18n/locales` directory. These files contain the translation strings for each supported language. The structure of this directory typically includes subfolders for each language, with JSON files inside representing various namespaces or sections of the application.
 
 ## Best Practices
 
