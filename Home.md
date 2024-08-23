@@ -14,6 +14,10 @@ Feature-Sliced Design promotes the division of a system into layers and segments
 * **Entities**: This layer handles domain-specific entities, such as user models, product data, etc.
 * **Shared**: Contains shared resources, utilities, and components that can be reused across different features and layers.
 
-By following this structure, we ensure that our codebase remains clean and organized. Each layer is responsible for a specific part of the application, which makes it easier to manage and scale the project as it grows. 
+
+### Layer Communication
+By following this structure, we ensure that our codebase remains clean and organized. Each layer is responsible for a specific part of the application, which makes it easier to manage and scale the project as it grows.
+
+It is important to note that in accordance with the principles of Feature-Sliced Design, lower-level modules cannot directly use or depend on higher-level modules. This ensures that the architecture remains modular and that each layer's responsibilities are clearly defined and maintained. For example, a module in the Entities layer should not directly import or depend on a module from the Features or App layers. This separation helps maintain the integrity of the architecture and supports the scalability of the project.
 
 Feel free to explore this wiki for more details on how to work within the Altzone-WebPages project, best practices, and guidelines.
