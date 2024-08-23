@@ -1,3 +1,4 @@
+## Structure
 Our project is built using the [Feature-Sliced Design](https://feature-sliced.design/) methodology, alongside the powerful capabilities of Next.js. This architectural approach allows us to organize our code in a way that is modular, scalable, and easy to maintain.
 
 ## Key Principles of Feature-Sliced Design
