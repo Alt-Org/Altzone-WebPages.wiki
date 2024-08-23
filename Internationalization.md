@@ -1,6 +1,4 @@
-# Internationalization (i18n) on Our Web pages.
-
-## Overview
+# Overview
 
 Our pages support multiple languages, allowing users to interact with the interface in their preferred language. This functionality is achieved through internationalization (i18n). In our project, we have two primary hooks for managing localization: `useServerTranslation` and `useClientTranslation`. Below, we'll outline the key aspects of their usage and the configuration of localization files.
 
