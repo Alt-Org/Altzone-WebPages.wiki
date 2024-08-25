@@ -28,6 +28,7 @@ Branches should be named with the format: `<developer>/<prefix>/<shortdescriptio
 
 ## To Create a Branch
 
+All branches should be created from the dev branch. This ensures that new work is based on the latest development code. <br />
 Please use the Issues page on GitHub (see pictures below).
 
 ![Issues Page](https://github.com/Alt-Org/Altzone-WebPages/blob/main/images/picture1234.PNG)
@@ -45,7 +46,16 @@ When the task is done please make a pull request to the "dev" branch  (see pictu
 
 ![Pull request Page](https://github.com/Alt-Org/Altzone-WebPages/blob/main/images/picture21.PNG)
 
-### Please also write the following text to the description: "Fixes #issue_number". So we can close the related issue automatically. 
+### Pull Request Title and Description
+
+- **Title:** The pull request title should follow the branch naming format and briefly describe the purpose of the changes.
+  
+  **Example:** `mikhail/feature/add-authentication`
+
+- **Description:**
+  - Start the description with `Fixes #issue_number` to automatically close the related issue when the pull request is merged.
+  - Provide a clear and concise explanation of what the pull request does, including any important details that reviewers should be aware of.
+
 
 ## Notes
 - Do not do multiple things in a single branch.
