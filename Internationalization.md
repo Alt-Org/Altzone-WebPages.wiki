@@ -6,14 +6,14 @@ Our pages support multiple languages, allowing users to interact with the interf
 
 ### `useServerTranslation`
 
-`useServerTranslation` is the primary hook for handling translations on the server side. We recommend using this hook at the top level of your application, particularly within the `app` directory. By leveraging this hook at the highest level, you ensure that all subsequent components have access to the necessary translations without the need for redundant translation logic.
+`useServerTranslation` is the primary hook for handling translations on the server side. We recommend using this hook at the top level of the application, particularly within the `app` directory. By leveraging this hook at the highest level, you ensure that all subsequent components have access to the necessary translations without the need for redundant translation logic.
 
 ![image](https://github.com/user-attachments/assets/af1823e3-ddb9-4c7a-8625-956e852bbb52)
 
 
 ### `useClientTranslation`
 
-`useClientTranslation` is designed for client-side translations. This hook is useful when you need to handle translations dynamically on the client, such as when updating the UI based on user interactions or fetching additional translation data after the initial server render. However, for most static content, `useServerTranslation` should be preferred to reduce the complexity of managing translations on the client side.
+`useClientTranslation` is designed for client-side translations. This hook is useful when we need to handle translations dynamically on the client, such as when updating the UI based on user interactions or fetching additional translation data after the initial server render. However, for most static content, `useServerTranslation` should be preferred to reduce the complexity of managing translations on the client side.
 ![image](https://github.com/user-attachments/assets/65fbc370-51eb-4e95-b83c-012489356f18)
 
 
