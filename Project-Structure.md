@@ -31,7 +31,7 @@ import { MyComponentHeader} from '../MyComponentHeader/MyComponentHeader';
 ```
 
 ### Between modules (absolute imports via `index.ts`):
-When importing between different modules, we use absolute paths that are configured based on the index.ts file (*Public API*) of each module. This setup makes cross-module dependencies easier to manage.
+When importing between different modules, we use absolute paths that are configured based on the index.ts file (*Public API*) of each module.
 
 1) Create an `index.ts` file in the module folder to centralize exports:
 ```typescript
