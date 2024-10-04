@@ -16,3 +16,32 @@ Feature-Sliced Design promotes the division of a system into layers and segments
 By following this structure, we ensure that our codebase remains clean and organized. Each layer is responsible for a specific part of the application, which makes it easier to manage and scale the project as it grows.
 
 It is important to note that in accordance with the principles of Feature-Sliced Design, modules cannot directly use or depend on the same or higher-level modules. This ensures that the architecture remains modular and that each layer's responsibilities are clearly defined and maintained. For example, a module in the Entities layer should not directly import or depend on a module from the Features or App layers. This separation helps maintain the integrity of the architecture and supports the scalability of the project.
+
+## Relative and Absolute Imports
+
+In our project, **modules should use relative paths within themselves**, but when referring to other modules, we make use of **absolute paths** through a central `index.ts` file. This allows for a clear structure internally while maintaining scalability and ease of navigation when interacting across different layers or features.
+
+### Inside a module (relative imports):
+Within a module, all internal dependencies should be imported using relative paths to keep the module self-contained and flexible.
+
+```typescript
+// features/MyFeature/ui/MyComponent
+// Correct: relative import within the same module
+import { MyComponentHeader} from '../MyComponentHeader/MyComponentHeader';
+```
+
+### Between modules (absolute imports via `index.ts`):
+When importing between different modules, we use absolute paths that are configured based on the index.ts file (*Public API*) of each module. This setup makes cross-module dependencies easier to manage.
+
+1) Create an `index.ts` file in the module folder to centralize exports:
+```typescript
+// features/MyFeature/index.ts
+export { MyComponent } from './MyComponent';
+```
+
+2) Use absolute imports to access this module from another feature or layer:
+```typescript
+// Importing MyComponent from another module
+import { MyComponent } from '@/features/MyFeature';
+```
+By organizing imports in this way, we achieve the balance between modularity and simplicity, ensuring that each module is both isolated and easy to reference from other parts of the codebase.
