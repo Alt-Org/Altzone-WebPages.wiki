@@ -52,7 +52,7 @@ By organizing imports in this way, we achieve the balance between modularity and
 
 ![image](https://github.com/user-attachments/assets/c81d8c25-635d-463a-9dac-5c444a143893)
 
-![image](https://github.com/user-attachments/assets/56d7cfe5-fea7-40b6-9d3b-340c8cfc0b1a)
+![image](https://github.com/user-attachments/assets/4dc6914c-a49c-4863-86bf-2c9fc5cc8c99)
 
 
 
