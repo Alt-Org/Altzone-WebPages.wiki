@@ -45,3 +45,12 @@ export { MyComponent } from './MyComponent';
 import { MyComponent } from '@/features/MyFeature';
 ```
 By organizing imports in this way, we achieve the balance between modularity and simplicity, ensuring that each module is both isolated and easy to reference from other parts of the codebase.
+
+## Examples of structure misuse (don't do like this)
+
+![image](https://github.com/user-attachments/assets/fcc33585-1a1a-4777-99f8-9883cf335ea0)
+
+![image](https://github.com/user-attachments/assets/c81d8c25-635d-463a-9dac-5c444a143893)
+
+
+
