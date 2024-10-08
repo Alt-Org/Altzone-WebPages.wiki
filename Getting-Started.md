@@ -1,10 +1,8 @@
 This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
-## Getting Started
-
 ### 
 ***
-Setting Up the Project
+### Setting Up the Project
 
 To open the project, I recommend using [GitHub Desktop](https://desktop.github.com/download/).
 
