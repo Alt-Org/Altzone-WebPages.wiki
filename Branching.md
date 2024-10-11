@@ -31,7 +31,9 @@ Branch names should be prefixed by your username, followed by the type of task y
 
 ## Creating a Branch
 
-All branches must be created from the **dev** branch to ensure your work is based on the latest development code. Follow these steps when creating a branch:
+ ⚠️ All branches must be created from the **dev** branch to ensure your work is based on the latest development code.
+
+### Follow these steps when creating a branch:
 
 1. Go to the **Issues** page in GitHub.
 2. **Assign the issue to yourself** to avoid conflicts where others may work on the same issue simultaneously.
