@@ -46,13 +46,16 @@ Branch names should be prefixed by your username, followed by the type of task y
 | ![Change source branch](https://github.com/user-attachments/assets/c7bcd00b-8e0c-4cfb-a939-82c07b89fb7a) | ![Create new branch](https://github.com/user-attachments/assets/5598fd93-4bf0-42c5-b0b8-707d94ed10d2) |
 |:--------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------:|
 
+---
+
 5. After successfully creating the branch, **add it to the project board** under "In Progress" to track your work.
 
    ![Add to project board](https://github.com/user-attachments/assets/71279c4e-744d-47e0-9280-cbc16ea67caf)
 
-6. If everything is done correctly, you should now see your new branch in **VS Code** under Source Control, and it will be properly linked to the project.
+6. If everything is done correctly, you should see your new branch in **VS Code** under Source Control, where it will be linked to the project. Alternatively, you can **pull the branch** using other GitHub options, such as GitHub Desktop or pulling via URL.
 
-   ![Branch in VS Code](https://github.com/user-attachments/assets/ba9b3273-4a84-4a2b-911f-307cf813c256)
+   | ![Branch in VS Code](https://github.com/user-attachments/assets/ba9b3273-4a84-4a2b-911f-307cf813c256) | ![Pull options](https://github.com/user-attachments/assets/a787a525-2d4b-4f30-a1cc-181b028bfc95) |
+   |:--------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------:|
 
 ---
 
