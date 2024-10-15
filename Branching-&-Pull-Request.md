@@ -59,31 +59,7 @@ Branch names should be prefixed by your username, followed by the type of task y
 
 ---
 
-## Pull Request
 
-Once your task is complete, you can create a pull request from the main GitHub window or the **Pull Requests** tab.
-
-<img width="931" alt="image" src="https://github.com/user-attachments/assets/0715ab6e-a8f9-482f-abf3-1c82bd587c2d">
-
-- Alternatively, you can create a pull request directly from **VS Code** using the **Pull Requests** extension.
-
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/e04a9172-ed09-40ff-8750-ae8fd8f320c1">
-
-### Pull Request Title and Description
-
-- **Title:** The pull request title should follow the branch naming format and briefly describe the purpose of the changes.
-
-  **Example:** `joni/feature/123-add-authentication`
-
-- **Description:**
-  - Start the description with **`Fixes #issue_number`** to automatically close the related issue when the pull request is merged.
-  - Provide a clear and concise explanation of what the pull request does, including any important details that reviewers should be aware of.
-
-   ![Pull request description example](https://github.com/user-attachments/assets/d21b1de3-c95f-46d5-b8d8-f1a1a0e25386)
-
-- After submitting your pull request, you can move on to the next task. However, make sure you have allocated time to address any feedback or additional fixes that might come up in the review process, so you can ensure your changes are completed and merged.
-
----
 
 ## Notes
 
