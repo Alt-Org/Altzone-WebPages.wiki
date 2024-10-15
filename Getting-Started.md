@@ -1,55 +1,91 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🚀 Next.js Project Setup
 
-### 
-***
-### Setting Up the Project
+This project is a [Next.js](https://nextjs.org/) application bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
-To open the project, I recommend using [GitHub Desktop](https://desktop.github.com/download/).
+---
 
-<img width="640" alt="GitHub Desktop" src="https://github.com/user-attachments/assets/3c0464dc-e86c-4eba-aa9b-49c067c82386">  
+## 🛠️ Project Setup
 
-### Working with GitHub Desktop
+### 1. Prerequisites
 
-In GitHub Desktop, make sure to select the `dev` branch.  
-Afterward, open the `dev` branch in Visual Studio Code (or your preferred IDE).
+Before you start, make sure you have the following tools installed:
 
-<img width="743" alt="Selecting dev branch" src="https://github.com/user-attachments/assets/678627cc-aa42-49b4-bb3e-5f04a2762c47">  
+- **[GitHub Desktop](https://desktop.github.com/download/)**: Simplifies version control and repository management.
+- **[Visual Studio Code](https://code.visualstudio.com/)** (or any preferred IDE).
+- A copy of the `.env` file (to be provided separately).
 
-Once the branch is open in your IDE, add the `.env` file you received to the root directory.
+---
 
-<img width="208" alt="Adding .env file" src="https://github.com/user-attachments/assets/aa307ad2-a0a9-4de5-9a8a-f3e5056ae4e0">  
+### 2. Cloning the Repository
 
-### Running the Development Server
+Follow these steps to clone the repository:
 
-Now, to start the development server, run the following command in your terminal:
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Navigate to the `main` branch on GitHub and click the **Code** button.   
+- Then press **Open With GitHub Desktop** button.
 
-Open [http://localhost:5173](http://localhost:5173) with your browser to see the result.
+   <img src="https://github.com/user-attachments/assets/b56b4977-2c17-4568-b72b-6ea0169dddf4" alt="Code Button" width="50%" />
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+- In **GitHub Desktop**, clone the repository, and select the `dev` branch. 
+- Once cloned, press **Open the Project in Visual Studio Code**.
 
-## Learn More
+   <img src="https://github.com/user-attachments/assets/f0da46fd-e601-4b58-a514-6556ce83053b" alt="Switch to Dev Branch" width="50%" />
+---
 
-To learn more about Next.js, take a look at the following resources:
+### 3. Adding Environment Variables
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Place the `.env` file in the root directory of your project to configure environment-specific variables.  
+  <img src="https://github.com/user-attachments/assets/041adc10-0fd6-4c0e-8c6e-193319fdd3eb" alt="Add .env file" width="25%" />
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 💻 Running the Development Server
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+To start the development server, follow these steps:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+1. **Install Dependencies**  
+   Open your terminal in the project directory and run one of the following commands, depending on the package manager you prefer:
 
+   ```bash
+   # Using npm
+   npm install && npm run dev
+
+   # Using Yarn
+   yarn install && yarn dev
+
+   # Using pnpm
+   pnpm install && pnpm dev
+
+   # Using Bun
+   bun install && bun dev
+
+
+📖Note: The install command is only required for the first run or whenever new dependencies are added.
+---
+
+🌐 Open [http://localhost:5173](http://localhost:5173) in your preferred browser to view the application.
+
+📝 Start editing the page by modifying `app/page.tsx`. Changes will automatically reflect in the browser, providing a seamless development experience.
+
+🔤 This project leverages [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to optimize and load **Inter**, a custom Google Font, ensuring better performance and typography.
+
+---
+
+## 📚 Learn More
+
+Expand your Next.js knowledge with these resources:
+
+- 📖 [Next.js Documentation](https://nextjs.org/docs) - Dive deep into Next.js features and API.
+- 🎓 [Learn Next.js](https://nextjs.org/learn) - A hands-on interactive tutorial.
+
+Feel free to explore the [Next.js GitHub repository](https://github.com/vercel/next.js/)—your feedback and contributions are always welcome!
+
+---
+
+## 🚀 Deploying with Vercel
+
+Deploy your Next.js application effortlessly using the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme), crafted by the creators of Next.js.
+
+For comprehensive deployment instructions, refer to the [Next.js Deployment Documentation](https://nextjs.org/docs/deployment).
+
+---
