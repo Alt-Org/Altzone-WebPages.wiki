@@ -16,7 +16,7 @@ Before you begin, please ensure you have the following tools installed on your c
 
 ## 🚀 Step-by-Step Setup
 
-### 1. Clone the Repository
+### 1. Clone the Repository from GitHub
 
 1. Navigate to the **Altzone Web-Pages** repository on GitHub and ensure you're on the `main` branch.
 2. Click the **Code** button to reveal the repository URL.
@@ -27,7 +27,7 @@ Before you begin, please ensure you have the following tools installed on your c
 
    <img src="https://github.com/user-attachments/assets/8bcd78f7-b689-4228-a313-41c30b374c0c" alt="Open with GitHub Desktop" width="400" />
 
-### 2. Clone the Repository Locally
+### 2. Set Up the Project Locally
 
 1. In GitHub Desktop, verify the URL again and choose your preferred local directory for the project.
 2. Click **Clone** to download the repository to your local machine.
