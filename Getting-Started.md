@@ -26,8 +26,11 @@ Follow these steps to clone the repository:
    <img src="https://github.com/user-attachments/assets/b56b4977-2c17-4568-b72b-6ea0169dddf4" alt="Code Button" width="50%" />
 
 
-- In **GitHub Desktop**, clone the repository, and select the `dev` branch. 
-- Once cloned, press **Open the Project in Visual Studio Code**.
+- In **GitHub Desktop**, clone the repository. 
+
+   <img width="421" alt="image" src="https://github.com/user-attachments/assets/f262cf23-6211-491d-a0ac-01ac476602f2">
+
+- Once cloned, select the `dev` branch and then press **Open the Project in Visual Studio Code**.
 
    <img src="https://github.com/user-attachments/assets/f0da46fd-e601-4b58-a514-6556ce83053b" alt="Switch to Dev Branch" width="50%" />
 ---
@@ -61,6 +64,7 @@ To start the development server, follow these steps:
 
 
 📖Note: The install command is only required for the first run or whenever new dependencies are added.
+
 ---
 
 🌐 Open [http://localhost:5173](http://localhost:5173) in your preferred browser to view the application.
