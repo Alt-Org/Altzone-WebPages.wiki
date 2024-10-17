@@ -1,3 +1,40 @@
+# Branching Strategy
+
+This document outlines the branching strategy and naming conventions to maintain consistency and clarity in our development process.
+
+---
+
+## 📂 Branch Prefixes
+
+Use the following prefixes to categorize your branches:
+
+- **`feature`**: New features
+- **`bug`**: Bug fixes
+- **`hotfix`**: Urgent, critical fixes
+- **`enhancement`**: Improvements to existing features
+- **`refactor`**: Code refactoring
+- **`docs`**: Documentation updates
+- **`test`**: Adding or updating tests
+- **`chore`**: Non-functional tasks (e.g., dependency updates)
+- **`perf`**: Performance improvements
+- **`style`**: Code style changes (e.g., formatting, whitespace)
+
+---
+
+## 📝 Naming Convention
+
+Branch names should follow this structure for better traceability:
+
+**`<username>/<prefix>/<issue-number or short-description>`**
+
+### Examples:
+
+- `joni/feature/1-add-authentication`
+- `peter/bug/12-fix-login-issue`
+- `parker/hotfix/123-resolve-database-error`
+
+---
+
 ## 🚀 Creating a Branch
 
 ⚠️ **All branches must be created from the `dev` branch** to ensure they are based on the latest development code.
