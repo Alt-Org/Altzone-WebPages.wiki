@@ -1,68 +1,85 @@
-# Branching Strategy
+# Getting Started with the Project
 
-This document outlines the branching strategy and naming conventions to maintain consistency and clarity in our development process.
-
----
-
-## 📂 Branch Prefixes
-
-Use the following prefixes to categorize your branches:
-
-- **`feature`**: New features
-- **`bug`**: Bug fixes
-- **`hotfix`**: Urgent, critical fixes
-- **`enhancement`**: Improvements to existing features
-- **`refactor`**: Code refactoring
-- **`docs`**: Documentation updates
-- **`test`**: Adding or updating tests
-- **`chore`**: Non-functional tasks (e.g., dependency updates)
-- **`perf`**: Performance improvements
-- **`style`**: Code style changes (e.g., formatting, whitespace)
+Welcome to the project setup guide! This document will help you configure the project locally on your machine, ensuring a smooth development experience. Follow the steps below to get everything up and running.
 
 ---
 
-## 📝 Naming Convention
+## ⚙️ Prerequisites
 
-Branch names should follow this structure for better traceability:
+Before you begin, please ensure you have the following tools installed on your computer:
 
-**`<username>/<prefix>/<issue-number or short-description>`**
-
-### Examples:
-
-- `joni/feature/1-add-authentication`
-- `peter/bug/12-fix-login-issue`
-- `parker/hotfix/123-resolve-database-error`
+- **[GitHub Desktop](https://desktop.github.com/)** – A user-friendly application for managing Git repositories.
+- **[Visual Studio Code](https://code.visualstudio.com/)** – A powerful and popular IDE for coding (or use your preferred IDE).
+- **Environment Files** – These will be provided to you separately.
 
 ---
 
-## 🚀 Creating a Branch
+## 🚀 Step-by-Step Setup
 
-⚠️ **All branches must be created from the `dev` branch** to ensure they are based on the latest development code.
+### 1. Clone the Repository
 
-### Follow these steps to create a branch:
+1. Navigate to the **Altzone Web-Pages** repository on GitHub and ensure you're on the `main` branch.
+2. Click the **Code** button to reveal the repository URL.
 
-1. **Go to the Issues page in GitHub** and locate the issue you're working on.
-2. **Assign the issue to yourself** to prevent overlapping work.
+   <img src="https://github.com/user-attachments/assets/08c19edb-15b9-47af-a1c3-4315a6e6cf9b" alt="Code button on GitHub" />
 
-   <img width="802" alt="Assign issue" src="https://github.com/user-attachments/assets/fc332e6e-66c1-49e4-9701-a33127954ba6">
+3. Confirm that the URL is correct, then select **Open with GitHub Desktop**.
 
-3. **Create the branch** using the button on the right. Follow the naming convention and ensure you set the branch source to `dev`.
+   <img src="https://github.com/user-attachments/assets/8bcd78f7-b689-4228-a313-41c30b374c0c" alt="Open with GitHub Desktop" width="400" />
 
-   | <img width="949" alt="Set branch source" src="https://github.com/user-attachments/assets/d1dc81c5-3a40-42e6-91ca-db6f79f462a0"> | <img width="866" alt="Branch naming" src="https://github.com/user-attachments/assets/e1022125-4a7e-41e5-bc3b-ce0ba5e9f35c"> |
-   |:--------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------:|
+### 2. Clone the Repository Locally
 
-4. After creating the branch, **add it to the project board** under the "In Progress" column to keep your tasks organized.
+1. In GitHub Desktop, verify the URL again and choose your preferred local directory for the project.
+2. Click **Clone** to download the repository to your local machine.
 
-   <img width="342" alt="Add to project board" src="https://github.com/user-attachments/assets/175304e0-ead5-47e1-b809-fffc9f6597f3">
+   <img src="https://github.com/user-attachments/assets/fffcaa8d-72c8-4c20-a4a9-2c20c0d26682" alt="Clone in GitHub Desktop" width="600" />
 
-5. Verify that your new branch is visible in **VS Code** under Source Control. Alternatively, you can pull the branch using other GitHub tools like GitHub Desktop.
+### 3. Switch to the `dev` Branch
 
-   | <img width="412" alt="VS Code branch" src="https://github.com/user-attachments/assets/d0ad8aaa-8f1b-4b2a-bc61-760466b599b4"> | <img width="283" alt="Pull branch" src="https://github.com/user-attachments/assets/8fb1d871-8b72-4f8a-9b78-56fc33f68e5a"> |
-   |:--------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------:|
+1. Once cloning is complete, switch to the `dev` branch (if you're a developer).
+2. Click **Open in Visual Studio Code** to launch the project in your IDE.
+
+   <img src="https://github.com/user-attachments/assets/a306e0ac-27d2-48cd-8c9f-b246035c3249" alt="Open in Visual Studio Code" width="400" />
+
+### 4. Add Environment Files
+
+1. In Visual Studio Code, navigate to the project folder named `frontend-next-migration`.
+2. Add the provided `.env` file to the root directory of the project.
+
+   <img src="https://github.com/user-attachments/assets/c6171361-cdd1-4ef8-9bac-5088485fd280" alt="Add .env file" width="400" />
 
 ---
 
-## 🧠 Best Practices
+## 🛠 Install Dependencies and Start the Project
 
-- **Keep it focused**: Avoid including multiple unrelated tasks in a single branch to maintain a clean and organized codebase.
-- **Be descriptive**: Use clear and concise descriptions in your branch names to make them easily identifiable.
+Now that your project is set up, it’s time to install the necessary dependencies and start the development server. Choose the appropriate package manager for your setup:
+
+> **Note:** The installation commands below are required only during the initial setup. If you have already installed the dependencies, you can skip this step.
+
+### Commands
+
+```bash
+# Using npm
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
+
+# Using yarn
+# Install dependencies
+yarn install
+
+# Start the development server
+yarn dev
+
+# Using pnpm (if you prefer pnpm)
+# Install dependencies
+pnpm install
+
+# Start the development server
+pnpm dev
+
+```
+
+If all steps have been successfully completed, you can now access the project at http://localhost:5173/.
