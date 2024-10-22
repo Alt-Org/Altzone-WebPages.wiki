@@ -26,9 +26,9 @@ Proper documentation is crucial for ensuring that your code is understandable an
 
 While thorough documentation is currently recommended rather than required, following this practice will improve the clarity of your code and ease future maintenance.
 
-### Future Requirement: Document Components with Storybook
+### Document Components with Storybook
 
-In the near future, documenting UI components using **Storybook** will become mandatory. Storybook provides visual documentation, making it easier to understand the behavior and appearance of components. Although this is not a current requirement, becoming familiar with Storybook and planning how to document your components will help you stay prepared.
+Documenting UI components using **Storybook** is now mandatory. Storybook provides visual documentation, making it easier to understand the behavior and appearance of components. Being familiar with Storybook and planning how to document your components will help ensure compliance with this requirement.
 
 ## 3. Testing (Future Requirement)
 
