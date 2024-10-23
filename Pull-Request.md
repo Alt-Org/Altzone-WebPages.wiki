@@ -25,16 +25,20 @@ For those who prefer working within their IDE, Visual Studio Code offers a **Pul
 <img width="210" alt="image" src="https://github.com/user-attachments/assets/08c8dd1b-9201-4351-a316-577565fc6bb5">
 
 
-## Crafting Your Pull Request Title and Description
+## Crafting Your Pull Request Title, Description and Assignee
+
+### **Assignee**
+- At First make sure you remember to **Assign** pull request for yourself.
 
 ### **Title**
-Your PR title should adhere to your branch naming conventions and clearly summarize the purpose of the changes. This helps maintainers quickly understand what your PR addresses.
+- Your PR title should adhere to your branch naming conventions and clearly summarize the purpose of the changes. This helps maintainers quickly understand what your PR addresses.
 
 ### **Description**
 - **Issue Link:** Begin the description with `Fixes #issue_number` to automatically link and close the related issue upon merging.
 - **Details:** Provide a concise summary of the changes, any context for the modifications, and highlight areas of interest or potential risks that reviewers should consider.
 
-![Pull Request Description Example](https://github.com/user-attachments/assets/d21b1de3-c95f-46d5-b8d8-f1a1a0e25386)
+
+![image](https://github.com/user-attachments/assets/2401c7ee-9f60-428c-b707-690bd63d08be)
 
 ## Final Steps
 
