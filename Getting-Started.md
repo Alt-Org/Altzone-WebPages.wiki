@@ -10,6 +10,7 @@ Before you begin, please ensure you have the following tools installed on your c
 
 - **[GitHub Desktop](https://desktop.github.com/)** – A user-friendly application for managing Git repositories.
 - **[Visual Studio Code](https://code.visualstudio.com/)** – A powerful and popular IDE for coding (or use your preferred IDE).
+- **[Node.JS](https://https://nodejs.org/en)** – A runtime environment and library that is used for running web applications.
 - **Environment Files** – These will be provided to you separately.
 
 ---
@@ -62,6 +63,9 @@ Now that your project is set up, it’s time to install the necessary dependenci
 # Using npm
 # Install dependencies
 npm install
+# If you are getting an error with this command you most likely are missing the package manager that comes with Node.JS. 
+# Check that you have Node.JS installed by typing "node" in CMD
+# If command reads "Welcome to Node.js" restart your computer and try again.
 
 # Start the development server
 npm run dev
