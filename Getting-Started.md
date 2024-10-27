@@ -60,6 +60,9 @@ Now that your project is set up, it’s time to install the necessary dependenci
 ### Commands
 
 ```bash
+# Navigate to correct path (root directory where package manager runs)
+cd frontend-next-migration
+
 # Using npm
 # Install dependencies
 npm install
