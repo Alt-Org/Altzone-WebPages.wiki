@@ -25,7 +25,7 @@ Use the following prefixes to categorize your branches:
 
 Branch names should follow this structure for better traceability:
 
-**`<username>/<prefix>/<issue-number or short-description>`**
+**`<username>/<prefix>/<issue-number and short-description>`**
 
 ### Examples:
 
