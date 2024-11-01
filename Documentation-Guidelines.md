@@ -4,20 +4,24 @@ As part of the Altzone-WebPages project, We strongly encourage all team members 
 
 To facilitate this, we will be using **JSDoc** for documenting our TypeScript code and **Storybook** for documenting our React components. Below is a breakdown of the guidelines and tools we will use:
 
+***
+
 ## 1. JSDoc for TypeScript Documentation
 
-**Purpose:**  
-JSDoc is a powerful tool for adding inline documentation to JavaScript & TypeScript code. By using JSDoc, we can generate detailed API documentation that helps developers understand how to use various functions, classes, and methods within our project.
+### **Purpose:**  
+JSDoc is an essential tool for documenting JavaScript and TypeScript code directly within the codebase. Using JSDoc, we generate API documentation that provides detailed information on how to use our project's functions, classes, interfaces, and methods. This documentation makes the codebase easier to understand, maintain, and extend for developers.
 
-**Guidelines:**
-- **Comment Style:** Use JSDoc comment blocks (`/** ... */`) to document all functions, classes, interfaces, types, and any complex logic.
-- **Type Annotations:** Since TypeScript includes type annotations, ensure that your JSDoc comments complement these types, providing additional context where necessary.
+### **Guidelines:**
+- **Comment Style:** Use JSDoc comment blocks (`/** ... */`) to document functions, classes, interfaces, types, and any complex logic. Place these comments directly above the relevant code, providing clear explanations about the purpose and functionality of the code. Consistency is key, as it ensures that documentation across the project follows the same structure.
+- **Type Annotations:** Since TypeScript already includes type annotations, JSDoc comments should enhance and complement these types. JSDoc is particularly useful for explaining _how _and _why _specific types are used, providing additional context that helps developers understand the intent behind each type annotation. Avoid using JSDoc to redefine types already defined by TypeScript.
 - **Required Tags:** Include tags such as `@param`, `@returns`, `@template`, and `@throws` to describe input parameters, return values, generics, and potential errors.
 - **Examples:** Provide code examples to demonstrate how to use a function, class, or interface.
 
 **Resources:**
 - [JSDoc Documentation](https://jsdoc.app/)
 - Internal project guidelines on using JSDoc with TypeScript.
+
+***
 
 ## 2. Storybook for React Component Documentation
 
@@ -33,6 +37,8 @@ Storybook is an excellent tool for documenting and testing React components in i
 **Resources:**
 - [Storybook Documentation](https://storybook.js.org/docs/react/get-started/introduction)
 - Internal project guidelines on using Storybook.
+
+***
 
 ## 3. General Documentation Best Practices
 
