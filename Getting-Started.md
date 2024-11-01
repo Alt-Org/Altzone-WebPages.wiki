@@ -72,21 +72,6 @@ npm install
 
 # Start the development server
 npm run dev
-
-# Using yarn
-# Install dependencies
-yarn install
-
-# Start the development server
-yarn dev
-
-# Using pnpm (if you prefer pnpm)
-# Install dependencies
-pnpm install
-
-# Start the development server
-pnpm dev
-
 ```
 
 If all steps have been successfully completed, you can now access the project at http://localhost:5173/.
