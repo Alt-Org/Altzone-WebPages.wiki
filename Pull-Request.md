@@ -54,6 +54,8 @@ After submitting your pull request, you can move on to other tasks. However, ens
 ---
 
 # Handling requested changes
+![image](https://github.com/user-attachments/assets/15f0b8b0-a96e-4974-aed5-71ad7894c189)
+
 If your pull request receives feedback with requested changes, address these changes promptly to keep the review process moving smoothly. After making the necessary updates, re-request a review from the reviewer to ensure they are aware of the adjustments.
 
 ![image](https://github.com/user-attachments/assets/50c551c0-d383-4476-82fd-888c3efce140)
